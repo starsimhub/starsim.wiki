@@ -16,6 +16,6 @@ This page lists the current planned future versions of Starsim. Note that these 
 
 ## Version 2.5
 
-**What**: A new family planning (FP) module, based on [FPsim[(https://fpsim.org).
+**What**: A new family planning (FP) module, based on [FPsim](https://fpsim.org).
 
 **When**: Q1 2025
